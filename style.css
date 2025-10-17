@@ -1,0 +1,68 @@
+.bootstrap-container{
+    background-color: orange;
+}
+
+.middle-part{
+    background-color:#F0F1EC;
+    padding: 50px 0;
+    width: 100%;
+}
+
+.box{
+    background-color: white;
+    overflow: hidden;
+    border: none;
+    border-radius: 15px;
+    gap: 10px;
+    padding: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+}    
+.button{
+    background-color: orangered;
+    border: none;
+    width: 100%;
+    color: white;
+}
+
+#heading{
+    background-color: #F0F1EC;
+}
+
+.box-image{
+    width: 100%;
+}
+
+.box-body{
+    text-align: center;
+    font-weight: bold;
+}
+
+.About{
+    background-color: #F0F1EC;
+}
+
+.flex-items{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 150px;
+    margin-top: 0;
+}
+
+.flex-div{
+    height: 25px;
+    background-color: #F0F1EC;
+    height: 50px;
+    width: 300px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 10px;   
+}
+
+.Contact{
+    margin-left: 50px;
+    margin-top: 100px;
+}
+
+.flex-container{
+    margin-bottom: 20px;
+}
